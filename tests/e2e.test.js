@@ -220,7 +220,7 @@ const isLocked = (page) => page.$eval('#letterPreview', (e) => e.innerHTML.inclu
   await page.click('#coPay');
   await page.waitForTimeout(800);
   check('BUYER PROTECTION: not ready → no redirect, "nie pobraliśmy żadnych środków"', captured2.length === 0 && await page.$eval('#coError', (e) => !e.hidden && e.textContent.includes('Sprzedaż chwilowo niedostępna – nie pobraliśmy żadnych środków')), captured2);
-  check('partner slot is neutral (no invented business)', await page.$eval('#partnerSlot', (e) => !e.hidden && e.textContent.includes('Miejsce dla partnera')));
+  check('partner slot is neutral (no invented business)', await page.$eval('#partnerSlot', (e) => !e.hidden && e.textContent.includes('Twoja reklama tutaj') && e.querySelector('a[href="/kontakt.html"]') && !/579/.test(e.textContent)));
   await context.close();
 
   /* ======================= 5. Telefon ======================= */

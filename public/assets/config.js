@@ -5,7 +5,7 @@
    Cloudflare Pages (Variables and Secrets).
    ===================================================================== */
 window.SITE_CONFIG = Object.freeze({
-  siteName: 'SprawdźOdprawę.pl',        // nazwa w nagłówku, stopce i PDF
+  siteName: 'KalkulatorOdprawy.pl',        // nazwa w nagłówku, stopce i PDF
   siteUrl: 'https://kalkulatorodprawy.pl/',  // adres serwisu (do regulaminu)
 
   // Cena PDF w zł – musi być równa cenie produktu w Stripe i zmiennej EXPECTED_AMOUNT (w groszach: 1499).

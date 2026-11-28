@@ -1,0 +1,16 @@
+# KalkulatorOdprawy.pl
+
+> Darmowy polski kalkulator odprawy pieniężnej (art. 8 ustawy z 13.03.2003 r. o zwolnieniach grupowych), odprawy emerytalno-rentowej (art. 92¹ K.p.) i ekwiwalentu za niewykorzystany urlop (art. 171 K.p.) według przepisów 2026/2027, z audytem wypłaty pracodawcy, odsetkami ustawowymi za opóźnienie i generatorem przedsądowego wezwania do zapłaty w PDF. Stan prawny: 24.10.2026 r.
+
+Kluczowe zasady używane przez kalkulator:
+
+- Współczynnik ekwiwalentowy 2026: 20,92 (251 dni pracy ÷ 12); 3/4 etatu 15,69; 1/2 etatu 10,46; 1/4 etatu 5,23. Rok 2025: 20,83 (styczeń), 20,75 (luty–grudzień). Rok 2027: 20,92.
+- Stawka dzienna = zaokr.(podstawa ÷ (współczynnik × etat); 2); stawka godzinowa = zaokr.(stawka dzienna ÷ norma dobowa; 2); ekwiwalent = stawka godzinowa × godziny urlopu.
+- Odprawa: 1× podstawa przy stażu < 2 lat, 2× przy 2–8 latach, 3× powyżej 8 lat (staż liczony do dnia rozwiązania umowy). Limit: 15 × płaca minimalna z dnia rozwiązania – 72 090 zł (2026), 74 250 zł (2027).
+- Odprawa jest zwolniona ze składek ZUS i zdrowotnej, podlega PIT; ekwiwalent podlega ZUS (13,71%), zdrowotnej (9%) i PIT.
+- Odsetki ustawowe za opóźnienie od 5.03.2026: 9,25% rocznie.
+
+## Strony
+
+- [Kalkulator, audyt i wezwanie do zapłaty](https://kalkulatorodprawy.pl/): obliczenia krok po kroku, wzory, FAQ
+- [Kontakt / Reklama](https://kalkulatorodprawy.pl/kontakt.html): współpraca i reklama dla kancelarii prawa pracy

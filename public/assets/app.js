@@ -248,7 +248,7 @@
         : r.shortfall > 0 ? esc(fmtZl(r.shortfall)) : (r.overpaid > 0 ? esc('nadpłata ' + fmtZl(r.overpaid)) : 'OK');
       const cls = r.pending ? 'text-slate-500' : (r.shortfall > 0 ? 'text-rose-700' : 'text-emerald-700');
       return `<tr><td>${esc(r.label)}</td><td class="v">${esc(fmtZl(r.correct))}</td>
-        <td class="v">${r.paid == null ? '<span class="text-slate-400 font-normal">nie wypłacono</span>' : esc(fmtZl(r.paid))}</td>
+        <td class="v">${r.paid == null ? '<span class="text-slate-500 font-normal">nie wypłacono</span>' : esc(fmtZl(r.paid))}</td>
         <td class="v ${cls}">${status}</td><td class="v font-normal">${esc(fmtDate(r.due))}</td>
         <td class="v font-normal">${esc(r.days)}</td><td class="v">${esc(fmtZl(r.interest))}</td></tr>`;
     }).join('');
@@ -590,9 +590,9 @@
   function renderLawCard(S, R) {
     const F = CONFIG.lawFirm;
     const summary = R && R.ok ? `Podstawa: ${fmtZl(R.base.B)}; ekwiwalent: ${fmtZl(R.ekw.gross)}; odprawa: ${fmtZl(R.odp.gross)}; niedopłata: ${fmtZl(R.audit.totalShort)}; staż: ${fmtYMD(R.odp.tenure)}; rozwiązanie umowy: ${S.end ? fmtDate(S.end) : '-'}.` : '';
-    const btn = 'inline-block rounded-lg font-semibold px-4 py-2 ';
-    const primary = 'bg-emerald-500 hover:bg-emerald-400 text-slate-900';
-    const secondary = 'bg-white/10 ring-1 ring-white/30 text-white hover:bg-white/20';
+    const btn = 'inline-flex items-center min-h-11 rounded-xl font-semibold px-4 py-2 ';
+    const primary = 'bg-emerald-700 hover:bg-emerald-800 text-white';
+    const secondary = 'bg-white ring-1 ring-slate-300 text-slate-900 hover:bg-slate-50';
     const ctas = [];
     if (F.url) ctas.push(`<a class="${btn}${primary}" href="${esc(F.url)}" target="_blank" rel="sponsored noopener noreferrer">Umów konsultację</a>`);
     if (F.email) ctas.push(`<a class="${btn}${secondary}" href="mailto:${esc(encodeURIComponent(F.email).replace(/%40/g, '@'))}?subject=${encodeURIComponent('Konsultacja – odprawa / ekwiwalent za urlop')}&amp;body=${encodeURIComponent('Dzień dobry,\nproszę o analizę mojego rozliczenia z pracodawcą.\n\n' + summary + '\n\n')}">Napisz do kancelarii</a>`);
@@ -606,9 +606,7 @@
     }
     $('lawCtas').innerHTML = pip;
     const slot = $('partnerSlot');
-    slot.hidden = false;
-    const a = $('partnerContact');
-    if (CONTACT_EMAIL) { a.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('Współpraca – miejsce dla partnera')}`; a.hidden = false; } else { a.removeAttribute('href'); a.hidden = true; }
+    slot.hidden = false; // „Twoja reklama tutaj” – stały link do /kontakt.html (bez telefonu na stronie głównej)
   }
 
   /* ======================================================================
