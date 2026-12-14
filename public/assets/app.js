@@ -358,7 +358,7 @@
     return {
       table: {
         headerRows: 1, widths,
-        body: [head.map((h) => ({ text: h, style: 'th' })), ...rows.map((r, i) => r.map((c, j) => ({ text: String(c).replace(/−/g, '-'), alignment: j === r.length - 1 ? 'right' : 'left', bold: i === totalIdx, fontSize: j === 1 && r.length === 3 ? 8 : 9 })))]
+        body: [head.map((h) => ({ text: h, style: 'th' })), ...rows.map((r, i) => r.map((c, j) => ({ text: String(c).replace(/−/g, '-'), alignment: j === r.length - 1 ? 'right' : 'left', noWrap: j === r.length - 1, bold: i === totalIdx, fontSize: j === 1 && r.length === 3 ? 8 : 9 })))]
       },
       layout: 'lightHorizontalLines', margin: [0, 2, 0, 10]
     };
@@ -403,7 +403,7 @@
       },
       footer: (page, pages) => ({
         columns: [
-          { text: CONFIG.pdfBranding ? `Wyliczenie: ${CONFIG.siteName} · stan prawny 24.10.2026` : '', fontSize: 7, color: '#94a3b8' },
+          { text: CONFIG.pdfBranding ? `Wyliczenie: ${CONFIG.siteName} · stan prawny 14.12.2026` : '', fontSize: 7, color: '#94a3b8' },
           { text: `Strona ${page} z ${pages}`, alignment: 'right', fontSize: 7, color: '#94a3b8' }
         ],
         margin: [56, 20, 56, 0]

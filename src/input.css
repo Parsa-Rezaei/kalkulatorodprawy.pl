@@ -5,9 +5,7 @@
  * Styl: biel, jeden spokojny akcent (emerald-700), czcionki systemowe, dużo światła.
  */
 @import "tailwindcss" source(none);
-@source "../public/index.html";
-@source "../public/kontakt.html";
-@source "../public/404.html";
+@source "../public/*.html";
 @source "../public/assets/app.js";
 
 @layer base {
@@ -78,6 +76,11 @@
   details > summary::-webkit-details-marker { display: none; }
   .chev { transition: transform .15s; color: #475569; }
   details[open] .chev { transform: rotate(180deg); }
+  .article > p, .article > ul, .article > ol { margin-top: 1rem; color: #334155; }
+  .article ul { list-style: disc; padding-left: 1.25rem; }
+  .article ol { list-style: decimal; padding-left: 1.25rem; }
+  .article li + li { margin-top: .4rem; }
+  .lead { font-size: 1.075rem; color: #0f172a !important; background: #f8fafc; border-left: 3px solid #047857; padding: 1rem 1.1rem; border-radius: .5rem; }
   .locked-blur { filter: blur(4px); user-select: none; pointer-events: none; }
   dialog { margin: auto; }
   dialog::backdrop { background: rgba(15, 23, 42, .5); }

@@ -1,16 +1,31 @@
 # KalkulatorOdprawy.pl
 
-> Darmowy polski kalkulator odprawy pieniężnej (art. 8 ustawy z 13.03.2003 r. o zwolnieniach grupowych), odprawy emerytalno-rentowej (art. 92¹ K.p.) i ekwiwalentu za niewykorzystany urlop (art. 171 K.p.) według przepisów 2026/2027, z audytem wypłaty pracodawcy, odsetkami ustawowymi za opóźnienie i generatorem przedsądowego wezwania do zapłaty w PDF. Stan prawny: 24.10.2026 r.
+> Bezpłatny kalkulator odprawy pieniężnej i ekwiwalentu za niewykorzystany urlop według polskich przepisów 2026/2027, z audytem wypłaty pracodawcy, odsetkami ustawowymi za opóźnienie i generatorem przedsądowego wezwania do zapłaty w PDF (14,99 zł; kalkulator i audyt bezpłatne).
 
-Kluczowe zasady używane przez kalkulator:
+Ostatnia aktualizacja: 2026-12-14. Stan prawny na: 14 grudnia 2026 r. Serwis informacyjny – to nie jest porada prawna.
 
-- Współczynnik ekwiwalentowy 2026: 20,92 (251 dni pracy ÷ 12); 3/4 etatu 15,69; 1/2 etatu 10,46; 1/4 etatu 5,23. Rok 2025: 20,83 (styczeń), 20,75 (luty–grudzień). Rok 2027: 20,92.
-- Stawka dzienna = zaokr.(podstawa ÷ (współczynnik × etat); 2); stawka godzinowa = zaokr.(stawka dzienna ÷ norma dobowa; 2); ekwiwalent = stawka godzinowa × godziny urlopu.
-- Odprawa: 1× podstawa przy stażu < 2 lat, 2× przy 2–8 latach, 3× powyżej 8 lat (staż liczony do dnia rozwiązania umowy). Limit: 15 × płaca minimalna z dnia rozwiązania – 72 090 zł (2026), 74 250 zł (2027).
-- Odprawa jest zwolniona ze składek ZUS i zdrowotnej, podlega PIT; ekwiwalent podlega ZUS (13,71%), zdrowotnej (9%) i PIT.
-- Odsetki ustawowe za opóźnienie od 5.03.2026: 9,25% rocznie.
+## Najważniejsze zasady
+
+- Odprawa (art. 8 ustawy z 13 marca 2003 r. o szczególnych zasadach rozwiązywania z pracownikami stosunków pracy z przyczyn niedotyczących pracowników): 1 × pensja przy stażu u pracodawcy krótszym niż 2 lata, 2 × od 2 do 8 lat, 3 × ponad 8 lat; staż liczony do dnia rozwiązania umowy; pracodawca zatrudniający co najmniej 20 osób; rozwiązanie z przyczyn niedotyczących pracownika.
+- Limit odprawy: 15 × minimalne wynagrodzenie z dnia rozwiązania umowy – 72 090 zł w 2026 r. (4806 zł), 74 250 zł w 2027 r. (4950 zł).
+- Odprawa emerytalna (art. 92¹ Kodeksu pracy): jednomiesięczne wynagrodzenie, raz.
+- Ekwiwalent za urlop (art. 171 Kodeksu pracy; § 19 rozporządzenia z 8 stycznia 1997 r.): stawka dzienna = zaokr.(podstawa ÷ (20,92 × etat)); stawka godzinowa = zaokr.(stawka dzienna ÷ 8); ekwiwalent = stawka godzinowa × godziny urlopu. Współczynnik 2026: 20,92 (251 ÷ 12); 3/4 etatu 15,69; 1/2 10,46; 1/4 5,23.
+- Termin wypłaty ekwiwalentu od 27.01.2026: termin wypłaty pensji, a gdy przypada przed rozwiązaniem umowy – 10 dni (art. 171 § 4–5 Kodeksu pracy).
+- Składki: odprawa bez ZUS i zdrowotnej (rozporządzenie z 18 grudnia 1998 r., § 2 ust. 1 pkt 2–3), z PIT; ekwiwalent: ZUS 13,71%, zdrowotna 9%, PIT. Ulga dla młodych do 85 528 zł.
+- Odsetki ustawowe za opóźnienie: 9,25% rocznie od 5 marca 2026 r. (stopa referencyjna NBP 3,75% + 5,5 p.p.).
 
 ## Strony
 
-- [Kalkulator, audyt i wezwanie do zapłaty](https://kalkulatorodprawy.pl/): obliczenia krok po kroku, wzory, FAQ
-- [Kontakt / Reklama](https://kalkulatorodprawy.pl/kontakt.html): współpraca i reklama dla kancelarii prawa pracy
+- [Kalkulator odprawy i ekwiwalentu za urlop 2026](https://kalkulatorodprawy.pl/): obliczenia krok po kroku, audyt wypłaty, wezwanie do zapłaty, wzory, przykłady, FAQ
+- [Odprawa ustawowa 2026 – ile pensji za lata pracy](https://kalkulatorodprawy.pl/odprawa-ile-pensji.html): progi stażu, limit, zwolnienia grupowe, odprawa emerytalna
+- [Ekwiwalent za urlop 2026 – wzór i współczynnik 20,92](https://kalkulatorodprawy.pl/ekwiwalent-za-urlop-2026.html): wzór, część etatu, termin wypłaty
+- [Podatek i ZUS od odprawy oraz ekwiwalentu](https://kalkulatorodprawy.pl/podatek-zus-od-odprawy.html): składki, PIT, przykład netto
+- [O serwisie i kontakt](https://kalkulatorodprawy.pl/kontakt.html): kto prowadzi serwis, kontakt, reklama
+- [Polityka prywatności i cookies](https://kalkulatorodprawy.pl/polityka-prywatnosci.html)
+
+## Źródła
+
+- Kodeks pracy: https://eli.gov.pl/eli/DU/1974/141/ogl
+- Ustawa o zwolnieniach grupowych (Dz.U. 2003 poz. 844): https://eli.gov.pl/eli/DU/2003/844/ogl
+- Rozporządzenie urlopowe z 8 stycznia 1997 r.: https://eli.gov.pl/eli/DU/1997/14/ogl
+- Płaca minimalna 2026 (Dz.U. 2025 poz. 1242): https://eli.gov.pl/eli/DU/2025/1242/ogl

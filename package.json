@@ -8,7 +8,10 @@
     "test:calc": "node --test tests/calc.test.mjs",
     "test:verify": "node tests/verify.test.mjs",
     "test:e2e": "node tests/e2e.test.js",
-    "test": "node --test tests/calc.test.mjs && node tests/verify.test.mjs && node tests/e2e.test.js"
+    "test": "node --test tests/calc.test.mjs && node tests/verify.test.mjs && node tests/e2e.test.js",
+    "build": "npm run build:css && node scripts/sitemap.mjs",
+    "build:pages": "python3 scripts/pages.py",
+    "build:images": "node scripts/images.js"
   },
   "devDependencies": {
     "@tailwindcss/cli": "4.3.3",
