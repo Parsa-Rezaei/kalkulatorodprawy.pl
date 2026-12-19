@@ -391,7 +391,7 @@
   function buildLetter(S, R, L) {
     const f = L.gender === 'f';
     const g = (m, w) => (f ? w : m);
-    const er = L.erName || '[nazwa pracodawcy]';
+    const er = L.erName || '(nazwa pracodawcy)';
     const items = R.audit.rows.filter((r) => r.shortfall > 0);
     const total = R.audit.totalShort;
     const anyPaid = items.some((r) => r.paid != null && r.paid > 0);
@@ -401,7 +401,7 @@
     if (kinds.includes('emer')) subjParts.push('odprawy emerytalno-rentowej');
     if (kinds.includes('ekw')) subjParts.push('ekwiwalentu pieniężnego za niewykorzystany urlop wypoczynkowy');
     const subtitle = (anyPaid ? 'o zapłatę wyrównania ' : 'o zapłatę ') + subjParts.join(' oraz ');
-    const iban = L.iban ? fmtIban(L.iban) : '[numer rachunku]';
+    const iban = L.iban ? fmtIban(L.iban) : '(numer rachunku)';
 
     const intro = `Działając we własnym imieniu, wzywam Pracodawcę – ${er} (dalej: „Pracodawca”) – do zapłaty na moją rzecz łącznej kwoty ${fmtZl(total)} brutto (słownie: ${amountInWords(total)}) tytułem:`;
     const list = items.map((r, i) => `${r.paid != null && r.paid > 0 ? 'wyrównania ' : ''}${r.title} – ${fmtZl(r.shortfall)} brutto, wraz z odsetkami ustawowymi za opóźnienie od dnia ${fmtDate(r.due + DAY)} do dnia zapłaty${i < items.length - 1 ? ';' : ''}`);

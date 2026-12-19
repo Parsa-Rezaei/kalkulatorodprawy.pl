@@ -312,8 +312,8 @@
       let bars = '';
       for (let i = 0; i < 24; i++) bars += `<div class="mb-2 h-3 rounded bg-slate-300 ${i % 5 === 4 ? 'w-2/3' : 'w-full'}"></div>`;
       box.innerHTML = `
-      <div class="flex justify-between gap-4 text-sm"><div>${esc(L.empName || '[imię i nazwisko]')}<br>${esc(L.empStreet || '[adres]')}<br>${esc(L.empCity)}</div><div class="text-right">${esc(L.place || '[miejscowość]')}, ${esc(fmtDate(L.letterDate))}</div></div>
-      <div class="mt-4 ml-auto w-fit text-sm text-left">${esc(L.erName || '[pracodawca]')}<br>${esc(L.erStreet)}<br>${esc(L.erCity)}</div>
+      <div class="flex justify-between gap-4 text-sm"><div>${esc(L.empName || '(imię i nazwisko)')}<br>${esc(L.empStreet || '(adres)')}<br>${esc(L.empCity)}</div><div class="text-right">${esc(L.place || '(miejscowość)')}, ${esc(fmtDate(L.letterDate))}</div></div>
+      <div class="mt-4 ml-auto w-fit text-sm text-left">${esc(L.erName || '(pracodawca)')}<br>${esc(L.erStreet)}<br>${esc(L.erCity)}</div>
       <p class="mt-5 text-center font-bold tracking-wide">PRZEDSĄDOWE WEZWANIE DO ZAPŁATY</p>
       <p class="text-center text-sm">kwota do zapłaty: ${esc(fmtZl(R.audit.totalShort))} brutto + odsetki</p>
       <div class="relative mt-4"><div class="locked-blur" aria-hidden="true">${bars}</div>
@@ -322,8 +322,8 @@
     }
     const W = C.buildLetter(S, R, L);
     box.innerHTML = `
-      <div class="flex justify-between gap-4 text-sm"><div>${esc(L.empName || '[imię i nazwisko]')}<br>${esc(L.empStreet || '[adres]')}<br>${esc(L.empCity)}</div><div class="text-right">${esc(L.place || '[miejscowość]')}, ${esc(fmtDate(L.letterDate))}</div></div>
-      <div class="mt-4 ml-auto w-fit text-sm text-left">${esc(L.erName || '[pracodawca]')}<br>${esc(L.erStreet)}<br>${esc(L.erCity)}</div>
+      <div class="flex justify-between gap-4 text-sm"><div>${esc(L.empName || '(imię i nazwisko)')}<br>${esc(L.empStreet || '(adres)')}<br>${esc(L.empCity)}</div><div class="text-right">${esc(L.place || '(miejscowość)')}, ${esc(fmtDate(L.letterDate))}</div></div>
+      <div class="mt-4 ml-auto w-fit text-sm text-left">${esc(L.erName || '(pracodawca)')}<br>${esc(L.erStreet)}<br>${esc(L.erCity)}</div>
       <p class="mt-5 text-center font-bold tracking-wide">PRZEDSĄDOWE WEZWANIE DO ZAPŁATY</p>
       <p class="text-center text-sm">${esc(W.subtitle)}</p>
       <p class="mt-4">${esc(W.intro)}</p>
