@@ -2,7 +2,7 @@
 
 > Bezpłatny kalkulator odprawy pieniężnej i ekwiwalentu za niewykorzystany urlop według polskich przepisów 2026/2027, z audytem wypłaty pracodawcy, odsetkami ustawowymi za opóźnienie i generatorem przedsądowego wezwania do zapłaty w PDF (14,99 zł; kalkulator i audyt bezpłatne).
 
-Ostatnia aktualizacja: 2026-12-14. Stan prawny na: 14 grudnia 2026 r. Serwis informacyjny – to nie jest porada prawna.
+Ostatnia aktualizacja: 2026-12-25. Stan prawny na: 14 grudnia 2026 r. Serwis informacyjny – to nie jest porada prawna.
 
 ## Najważniejsze zasady
 
@@ -16,6 +16,10 @@ Ostatnia aktualizacja: 2026-12-14. Stan prawny na: 14 grudnia 2026 r. Serwis inf
 
 ## Strony
 
+- [Ekwiwalent za urlop 2027](https://kalkulatorodprawy.pl/ekwiwalent-za-urlop-2027.html): współczynnik 20,92, część etatu, przykład
+- [Odprawa emerytalna i rentowa](https://kalkulatorodprawy.pl/odprawa-emerytalna-rentowa.html): art. 92¹ KP
+- [Odprawa przy likwidacji stanowiska](https://kalkulatorodprawy.pl/odprawa-art-10-likwidacja-stanowiska.html): art. 10 ustawy
+- [Regulamin](https://kalkulatorodprawy.pl/regulamin.html)
 - [Kalkulator odprawy i ekwiwalentu za urlop 2026](https://kalkulatorodprawy.pl/): obliczenia krok po kroku, audyt wypłaty, wezwanie do zapłaty, wzory, przykłady, FAQ
 - [Odprawa ustawowa 2026 – ile pensji za lata pracy](https://kalkulatorodprawy.pl/odprawa-ile-pensji.html): progi stażu, limit, zwolnienia grupowe, odprawa emerytalna
 - [Ekwiwalent za urlop 2026 – wzór i współczynnik 20,92](https://kalkulatorodprawy.pl/ekwiwalent-za-urlop-2026.html): wzór, część etatu, termin wypłaty

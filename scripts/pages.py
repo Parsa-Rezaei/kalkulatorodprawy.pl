@@ -27,6 +27,9 @@ GUIDES = [
     ('/odprawa-ile-pensji.html', 'Odprawa ustawowa: ile pensji za lata pracy'),
     ('/ekwiwalent-za-urlop-2026.html', 'Ekwiwalent za urlop 2026: wzór i współczynnik'),
     ('/podatek-zus-od-odprawy.html', 'Podatek i ZUS od odprawy i ekwiwalentu'),
+    ('/ekwiwalent-za-urlop-2027.html', 'Ekwiwalent za urlop 2027'),
+    ('/odprawa-emerytalna-rentowa.html', 'Odprawa emerytalna i rentowa'),
+    ('/odprawa-art-10-likwidacja-stanowiska.html', 'Odprawa przy likwidacji stanowiska'),
 ]
 
 def head(title, desc, path, extra_ld, robots='index, follow'):
@@ -85,7 +88,8 @@ def footer():
       <li><a class="flink" href="/#kalkulator">Kalkulator odprawy i ekwiwalentu</a></li>
       <li><a class="flink" href="/#faq">Najczęstsze pytania</a></li>
       <li><a class="flink" href="/kontakt.html">O serwisie / Kontakt / Reklama</a></li>
-      <li><a class="flink" href="/polityka-prywatnosci.html">Polityka prywatności i cookies</a></li></ul></nav>
+      <li><a class="flink" href="/polityka-prywatnosci.html">Polityka prywatności i cookies</a></li>
+      <li><a class="flink" href="/regulamin.html">Regulamin</a></li></ul></nav>
     <nav aria-label="Serwisy siostrzane"><p class="font-semibold text-slate-900">Inne nasze kalkulatory</p><ul class="mt-2">
       <li><a class="flink" href="https://ewidencjasprzedazy.pl/" rel="noopener">ewidencjasprzedazy.pl</a></li>
       <li><a class="flink" href="https://punktywzon.pl/" rel="noopener">punktywzon.pl</a></li></ul></nav>
@@ -336,4 +340,53 @@ p404 = head('Nie znaleziono strony – KalkulatorOdprawy.pl', 'Ta strona nie ist
 </main>
 ''' + footer()
 (ROOT / '404.html').write_text(p404, encoding='utf-8')
+# ---------------------------------------------------------------- strony z 25.12.2026
+UPDATED = '2026-12-25'
+UPDATED_PL = '25 grudnia 2026 r.'
+
+def faq(qa):
+    return '<h2 class="h2 mt-10">Pytania i odpowiedzi</h2>' + ''.join(f'<h3 class="mt-4 font-semibold">{q}</h3><p>{a}</p>' for q, a in qa)
+
+def table(head_, rows):
+    return ('<div class="overflow-x-auto mt-4"><table class="calc"><thead><tr>' + ''.join(f'<th>{h}</th>' for h in head_) + '</tr></thead><tbody>'
+            + ''.join('<tr>' + ''.join(f'<td>{c}</td>' for c in r) + '</tr>' for r in rows) + '</tbody></table></div>')
+
+guide('/ekwiwalent-za-urlop-2027.html', 'Ekwiwalent za urlop 2027 – współczynnik 20,92 i wzór', 'Ekwiwalent za urlop 2027',
+      'Ekwiwalent za urlop w 2027 r.: współczynnik 20,92, wartości dla części etatu, wzór krok po kroku i przykład obliczenia dla pensji 6000 zł.',
+      '<p><strong>W 2027 r. współczynnik ekwiwalentu dla pełnego etatu to 20,92</strong> (251 dni ÷ 12). Stawkę dzienną (podstawa ÷ współczynnik) dzielisz przez 8 i mnożysz przez godziny niewykorzystanego urlopu.</p>'
+      + table(['Etat', 'Współczynnik 2027'], [['pełny', '20,92'], ['3/4', '15,69'], ['1/2', '10,46'], ['1/3', '6,97'], ['1/4', '5,23']])
+      + '<h2 class="h2 mt-10">Przykład</h2><p>Pensja 6000 zł, pełny etat, 10 dni (80 godzin) urlopu: 6000 ÷ 20,92 = 286,81 zł; 286,81 ÷ 8 = 35,85 zł; 35,85 × 80 = <strong>2868,00 zł brutto</strong>.</p>'
+      + faq([('Który współczynnik, gdy urlop jest zaległy z 2026 r.?', 'W 2026 i 2027 r. pełnoetatowy współczynnik jest taki sam: 20,92.'),
+             ('Skąd liczba 251?', 'Od 365 dni odejmuje się niedziele, święta przypadające w inne dni niż niedziela i wolne wynikające z pięciodniowego tygodnia pracy (§ 19 rozporządzenia urlopowego).'),
+             ('Czy liczy się to tak samo przy części etatu?', 'Tak, ale współczynnik obniża się proporcjonalnie do etatu.')]),
+      ['urlop', 'kp'], ('Policz ekwiwalent', 'Wpisz pensję i godziny urlopu w kalkulatorze.'))
+
+guide('/odprawa-emerytalna-rentowa.html', 'Odprawa emerytalna i rentowa – ile wynosi i kiedy?', 'Odprawa emerytalna i rentowa',
+      'Odprawa emerytalna i rentowa z art. 92¹ Kodeksu pracy: jedna miesięczna pensja, raz w życiu. Warunki, sposób liczenia, podatek i przykład.',
+      '<p><strong>Odprawa emerytalna lub rentowa to jednomiesięczne wynagrodzenie</strong> (art. 92¹ Kodeksu pracy). Dostaje ją pracownik, który spełnia warunki do emerytury lub renty i którego stosunek pracy ustaje w związku z przejściem na nią.</p>'
+      + table(['Pytanie', 'Odpowiedź'], [['Kwota z Kodeksu pracy', '1 miesięczne wynagrodzenie'], ['Ile razy', 'raz'], ['Jak liczona', 'jak ekwiwalent za urlop'], ['Podatek', 'PIT']])
+      + '<h2 class="h2 mt-10">Przykład</h2><p>Pensja stała 6500 zł, bez składników zmiennych, umowa kończy się w związku z przejściem na emeryturę: odprawa wynosi <strong>6500 zł brutto</strong>.</p>'
+      + faq([('Czy mogę dostać więcej?', 'Tak, jeśli przewidują to przepisy szczególne, układ zbiorowy, regulamin wynagradzania lub umowa.'),
+             ('Czy dostanę ją drugi raz po powrocie do pracy?', 'Nie. Kto otrzymał odprawę, nie może ponownie nabyć do niej prawa.'),
+             ('Czy zależy od stażu?', 'Kodeksowa kwota nie zależy od stażu.')]),
+      ['kp', 'urlop', 'pit'], ('Sprawdź rozliczenie', 'Policz też ekwiwalent za niewykorzystany urlop.'))
+
+guide('/odprawa-art-10-likwidacja-stanowiska.html', 'Odprawa przy likwidacji stanowiska (art. 10) – ile?', 'Odprawa przy likwidacji stanowiska (art. 10)',
+      'Zwolnienie jednej osoby z powodu likwidacji stanowiska: kiedy należy się odprawa z art. 10 ustawy, ile wynosi, limit 2026 i 2027 oraz przykład.',
+      '<p><strong>Odprawa może należeć się także przy zwolnieniu jednej osoby</strong> (art. 10 w związku z art. 8 ustawy z 13 marca 2003 r.): pracodawca zatrudnia co najmniej 20 pracowników, a przyczyna niedotycząca pracownika jest wyłącznym powodem rozstania.</p>'
+      + table(['Staż u pracodawcy', 'Odprawa'], [['krócej niż 2 lata', '1 pensja'], ['od 2 do 8 lat', '2 pensje'], ['ponad 8 lat', '3 pensje']])
+      + '<p>Limit: 15 × minimalne wynagrodzenie z dnia rozwiązania umowy – 72 090 zł (2026), 74 250 zł (2027).</p>'
+      + '<h2 class="h2 mt-10">Przykład</h2><p>5 lat pracy, pensja 7000 zł, stanowisko zlikwidowane, firma ma 50 pracowników: 2 × 7000 zł = <strong>14 000 zł brutto</strong>.</p>'
+      + faq([('A w firmie poniżej 20 osób?', 'Ustawowa odprawa z tej ustawy co do zasady nie przysługuje.'),
+             ('Czy porozumienie stron wyklucza odprawę?', 'Nie zawsze. Liczy się rzeczywisty powód rozwiązania umowy, dlatego warto, aby był wpisany w porozumieniu.'),
+             ('Co gdy były też inne powody?', 'Jeśli pracodawca miał też przyczyny dotyczące pracownika, prawo do odprawy może nie powstać.')]),
+      ['zg', 'kp', 'mw2026'], ('Policz odprawę', 'Kalkulator uwzględnia staż i limit.'))
+
+reg = head('Regulamin serwisu KalkulatorOdprawy.pl – wezwanie PDF', 'Regulamin serwisu kalkulatorodprawy.pl: bezpłatny kalkulator, płatne wezwanie do zapłaty PDF, zawarcie umowy, odstąpienie od umowy i reklamacje.', '/regulamin.html', [crumbs_ld('/regulamin.html', 'Regulamin')]) + HEADER + '''
+<main id="tresc" class="mx-auto max-w-3xl px-4 sm:px-6 py-10 md:py-14 article">
+  <h1 class="mt-4 text-3xl md:text-4xl font-semibold tracking-tight text-slate-900">Regulamin serwisu</h1>
+  __PARAS__
+</main>
+''' + footer()
+(ROOT / 'regulamin.html').write_text(reg, encoding='utf-8')
 print('OK')

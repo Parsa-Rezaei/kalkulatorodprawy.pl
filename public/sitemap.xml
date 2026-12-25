@@ -2,32 +2,52 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://kalkulatorodprawy.pl/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://kalkulatorodprawy.pl/ekwiwalent-za-urlop-2026.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kalkulatorodprawy.pl/ekwiwalent-za-urlop-2027.html</loc>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://kalkulatorodprawy.pl/kontakt.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://kalkulatorodprawy.pl/odprawa-art-10-likwidacja-stanowiska.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kalkulatorodprawy.pl/odprawa-emerytalna-rentowa.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://kalkulatorodprawy.pl/odprawa-ile-pensji.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://kalkulatorodprawy.pl/podatek-zus-od-odprawy.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://kalkulatorodprawy.pl/polityka-prywatnosci.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://kalkulatorodprawy.pl/regulamin.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
   </url>
 </urlset>

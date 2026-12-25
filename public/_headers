@@ -11,5 +11,8 @@
   Cross-Origin-Resource-Policy: same-origin
   Strict-Transport-Security: max-age=31536000; includeSubDomains
 
+/llms.txt
+  X-Robots-Tag: noindex
+
 /api/*
   Cache-Control: no-store
