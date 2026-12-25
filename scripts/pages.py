@@ -304,7 +304,7 @@ priv = head('Polityka prywatności i cookies – KalkulatorOdprawy.pl', PRIV_DES
 (ROOT / 'polityka-prywatnosci.html').write_text(priv, encoding='utf-8')
 
 # ---------------------------------------------------------------- o serwisie / kontakt
-K_DESC = 'O serwisie KalkulatorOdprawy.pl: kto go prowadzi, kontakt e-mail, reklama i współpraca dla kancelarii prawa pracy. Telefon, WhatsApp oraz SMS.'
+K_DESC = 'O serwisie KalkulatorOdprawy.pl: kto go prowadzi, kontakt e-mail, reklama i współpraca dla kancelarii prawa pracy.'
 kontakt = head('O serwisie i kontakt – KalkulatorOdprawy.pl (reklama)', K_DESC, '/kontakt.html',
                [crumbs_ld('/kontakt.html', 'O serwisie i kontakt'),
                 {"@context": "https://schema.org", "@type": "ContactPage", "name": "O serwisie i kontakt", "url": SITE + '/kontakt.html', "inLanguage": "pl-PL", "dateModified": UPDATED,
@@ -319,13 +319,8 @@ kontakt = head('O serwisie i kontakt – KalkulatorOdprawy.pl (reklama)', K_DESC
   <section class="card mt-10" aria-labelledby="reklama">
     <h2 id="reklama" class="h2">Reklama i współpraca</h2>
     <p class="mt-2 text-slate-600">Kancelaria prawa pracy? Dotrzyj do pracowników, którzy właśnie liczą odprawę i ekwiwalent za urlop i szukają pomocy w sporze z pracodawcą.</p>
-    <dl class="mt-6 grid gap-4 sm:grid-cols-[10rem_1fr] text-sm">
-      <dt class="text-slate-600 pt-3">Telefon</dt>
-      <dd><a class="btn btn-ghost num" href="tel:+48579139744">+48 579 139 744</a></dd>
-      <dt class="text-slate-600 pt-3">WhatsApp / SMS</dt>
-      <dd class="flex flex-wrap gap-2"><a class="btn btn-primary" href="https://wa.me/48579139744" rel="noopener noreferrer" target="_blank">Napisz na WhatsApp</a><a class="btn btn-ghost" href="sms:+48579139744">Wyślij SMS</a></dd>
-    </dl>
-    <p class="mt-6 text-sm text-slate-600">Nie udzielamy porad prawnych przez telefon. W sprawie własnego rozliczenia skorzystaj z <a class="link" href="/#kalkulator">kalkulatora</a> lub z bezpłatnych porad <a class="link" href="https://www.pip.gov.pl" rel="noopener noreferrer" target="_blank">Państwowej Inspekcji Pracy</a>.</p>
+    <p class="mt-4">E-mail: <!--email_off--><a class="link font-normal" href="mailto:parsa.rezaei.2014@gmail.com?subject=Reklama">parsa.rezaei.2014@gmail.com</a><!--/email_off--></p>
+    <p class="mt-6 text-sm text-slate-600">Nie udzielamy indywidualnych porad prawnych. W sprawie własnego rozliczenia skorzystaj z <a class="link" href="/#kalkulator">kalkulatora</a> lub z bezpłatnych porad <a class="link" href="https://www.pip.gov.pl" rel="noopener noreferrer" target="_blank">Państwowej Inspekcji Pracy</a>.</p>
   </section>
 </main>
 ''' + footer()
