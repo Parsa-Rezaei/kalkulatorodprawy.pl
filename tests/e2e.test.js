@@ -51,6 +51,7 @@ const server = http.createServer((req, res) => {
 
 async function newPage(browser, opts = {}) {
   const context = await browser.newContext({ locale: 'pl-PL', acceptDownloads: true, viewport: { width: 1280, height: 900 }, ...opts });
+  await context.route('https://aiweblifting.com/**', route => route.fulfill({ status: 200, contentType: 'text/javascript', body: '' })); // czat AI – w testach pusty skrypt
   await context.addInitScript(() => {
     window.__csp = [];
     document.addEventListener('securitypolicyviolation', (e) => window.__csp.push(`${e.violatedDirective} ${e.blockedURI}`));

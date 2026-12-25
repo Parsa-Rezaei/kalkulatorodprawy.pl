@@ -1,6 +1,6 @@
 /*
  * Interfejs kalkulatora: formularz, wyniki, podgląd wezwania, PDF, okno płatności.
- * Cały kod działa w przeglądarce; nic nie jest wysyłane na serwer.
+ * Cały kod działa w przeglądarce; formularz niczego nie wysyła na serwer.
  */
 (function () {
   'use strict';

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Polityka bezpieczeństwa: tylko własne pliki, brak skryptów i stylów z zewnątrz -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://aiweblifting.com; style-src 'self'; img-src 'self' data: https://aiweblifting.com; font-src 'self'; connect-src 'self' https://aiweblifting.com wss://aiweblifting.com; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src https://aiweblifting.com; worker-src 'none'; upgrade-insecure-requests; media-src https://aiweblifting.com https://storage.googleapis.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Kalkulator Odprawy i Ekwiwalentu za Urlop 2026/2027 – Audyt Rozliczenia + Wezwanie do Zapłaty</title>
 <meta name="description" content="Oblicz odprawę (1×, 2× lub 3× pensji, limit 72 090 zł w 2026 i 74 250 zł w 2027 r.) oraz ekwiwalent za urlop (współczynnik 20,92). Sprawdź, czy pracodawca nie zaniżył wypłaty, policz odsetki 9,25% i pobierz przedsądowe wezwanie do zapłaty w PDF.">
@@ -97,7 +97,7 @@
     {
       "@type": "Question",
       "name": "Czy kalkulator wysyła gdzieś moje dane?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Nie. Wszystkie obliczenia i generowanie PDF odbywają się lokalnie w Twojej przeglądarce. Strona nie ładuje skryptów z zewnętrznych serwerów. Dane są zapamiętywane w pamięci tej przeglądarki tylko wtedy, gdy zaznaczysz taką opcję (numer konta nigdy), i możesz je w każdej chwili usunąć przyciskiem „Wyczyść dane”." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Nie. Wszystkie obliczenia i generowanie PDF odbywają się lokalnie w Twojej przeglądarce. Strona nie ładuje skryptów z zewnętrznych serwerów (poza czatem AI). Dane są zapamiętywane w pamięci tej przeglądarki tylko wtedy, gdy zaznaczysz taką opcję (numer konta nigdy), i możesz je w każdej chwili usunąć przyciskiem „Wyczyść dane”." }
     }
   ]
 }
@@ -510,7 +510,7 @@
     <details class="bg-white rounded-2xl ring-1 ring-slate-200 p-5"><summary class="font-semibold flex justify-between gap-4">Czy od odprawy pobiera się składki ZUS i podatek? <span class="chev transition">▾</span></summary><p class="mt-3 text-sm text-slate-700">Odprawa z tytułu rozwiązania stosunku pracy z przyczyn niedotyczących pracownika oraz odprawa emerytalno-rentowa są zwolnione ze składek ZUS i składki zdrowotnej. Podlegają natomiast podatkowi PIT (12% lub 32%), z wyjątkiem osób do 26. roku życia objętych ulgą dla młodych (do 85 528 zł przychodu rocznie). Ekwiwalent za urlop podlega składkom ZUS, składce zdrowotnej i PIT.</p></details>
     <details class="bg-white rounded-2xl ring-1 ring-slate-200 p-5"><summary class="font-semibold flex justify-between gap-4">Czy premie, prowizje i nadgodziny wchodzą do podstawy odprawy i ekwiwalentu? <span class="chev transition">▾</span></summary><p class="mt-3 text-sm text-slate-700">Tak. Składniki stałe uwzględnia się w wysokości należnej w miesiącu rozwiązania umowy, składniki zmienne za okresy nie dłuższe niż miesiąc (premie regulaminowe, prowizje, wynagrodzenie za nadgodziny) – w średniej z 3 miesięcy poprzedzających ten miesiąc, a składniki za okresy dłuższe (premie kwartalne, roczne) – w średniej z 12 miesięcy. Nie wlicza się m.in. nagród jubileuszowych, jednorazowych wypłat za określone osiągnięcie, wynagrodzenia chorobowego i dodatkowego wynagrodzenia rocznego.</p></details>
     <details class="bg-white rounded-2xl ring-1 ring-slate-200 p-5"><summary class="font-semibold flex justify-between gap-4">Ile mam czasu na dochodzenie zaległej odprawy lub ekwiwalentu? <span class="chev transition">▾</span></summary><p class="mt-3 text-sm text-slate-700">Roszczenia ze stosunku pracy przedawniają się z upływem 3 lat od dnia, w którym stały się wymagalne (art. 291 § 1 Kodeksu pracy). Od niewypłaconej w terminie kwoty należą się odsetki ustawowe za opóźnienie – od 5 marca 2026 r. 9,25% w skali roku.</p></details>
-    <details class="bg-white rounded-2xl ring-1 ring-slate-200 p-5"><summary class="font-semibold flex justify-between gap-4">Czy kalkulator wysyła gdzieś moje dane? <span class="chev transition">▾</span></summary><p class="mt-3 text-sm text-slate-700">Nie. Wszystkie obliczenia i generowanie PDF odbywają się lokalnie w Twojej przeglądarce. Strona nie ładuje skryptów z zewnętrznych serwerów. Dane są zapamiętywane w pamięci tej przeglądarki tylko wtedy, gdy zaznaczysz taką opcję (numer konta nigdy), i możesz je w każdej chwili usunąć przyciskiem „Wyczyść dane”.</p></details>
+    <details class="bg-white rounded-2xl ring-1 ring-slate-200 p-5"><summary class="font-semibold flex justify-between gap-4">Czy kalkulator wysyła gdzieś moje dane? <span class="chev transition">▾</span></summary><p class="mt-3 text-sm text-slate-700">Nie. Wszystkie obliczenia i generowanie PDF odbywają się lokalnie w Twojej przeglądarce. Strona nie ładuje skryptów z zewnętrznych serwerów (poza czatem AI). Dane są zapamiętywane w pamięci tej przeglądarki tylko wtedy, gdy zaznaczysz taką opcję (numer konta nigdy), i możesz je w każdej chwili usunąć przyciskiem „Wyczyść dane”.</p></details>
   </div>
 </section>
 
@@ -519,7 +519,7 @@
   <div class="mx-auto max-w-7xl px-4 py-8 text-xs text-slate-500 space-y-3">
     <p><b class="text-slate-700">Podstawa prawna:</b> art. 23¹, 30, 36¹, 92¹, 154, 155¹, 171, 264, 282, 291 i 300 ustawy z 26 czerwca 1974 r. – Kodeks pracy (w brzmieniu od 27.01.2026 r.); art. 8 i 10 ustawy z 13 marca 2003 r. o szczególnych zasadach rozwiązywania z pracownikami stosunków pracy z przyczyn niedotyczących pracowników; rozporządzenie MPiPS z 8 stycznia 1997 r. w sprawie szczegółowych zasad udzielania urlopu wypoczynkowego, ustalania i wypłacania wynagrodzenia za czas urlopu oraz ekwiwalentu pieniężnego za urlop; rozporządzenie MPiPS z 18 grudnia 1998 r. w sprawie szczegółowych zasad ustalania podstawy wymiaru składek (§ 2 ust. 1 pkt 2 i 3); rozporządzenia Rady Ministrów w sprawie minimalnego wynagrodzenia za pracę w 2026 r. (4806 zł) i w 2027 r. (4950 zł, z 14 września 2026 r.); art. 481 Kodeksu cywilnego.</p>
     <p><b class="text-slate-700">Zastrzeżenie:</b> kalkulator ma charakter informacyjny i nie stanowi porady prawnej ani podatkowej. Wyniki zależą od wprowadzonych danych. Regulamin wynagradzania, układ zbiorowy lub umowa mogą przewidywać świadczenia korzystniejsze niż ustawowe. W sprawach spornych skonsultuj się z radcą prawnym, adwokatem lub Państwową Inspekcją Pracy.</p>
-    <p><b class="text-slate-700">Prywatność:</b> obliczenia i dokument PDF powstają wyłącznie w Twojej przeglądarce; nie wysyłamy wpisanych danych na żaden serwer, nie używamy plików cookie ani zewnętrznych skryptów. Dane zapisujemy w pamięci przeglądarki tylko na Twoje życzenie (bez numeru konta).</p>
+    <p><b class="text-slate-700">Prywatność:</b> obliczenia i dokument PDF powstają wyłącznie w Twojej przeglądarce; nie wysyłamy wpisanych danych na żaden serwer, nie używamy plików cookie ani zewnętrznych skryptów (poza czatem AI). Dane zapisujemy w pamięci przeglądarki tylko na Twoje życzenie (bez numeru konta).</p>
     <p>© <span id="year">2026</span> <span data-site-name>SprawdźOdprawę.pl</span> · Stan prawny: 24.10.2026 r. <span id="contactLine"></span></p>
   </div>
 </footer>
@@ -547,5 +547,6 @@
 <script src="config.js"></script>
 <script src="assets/calc.js"></script>
 <script src="assets/app.js"></script>
+<script src="https://aiweblifting.com/widget.js" data-client="kalkulatorodprawy-pl" data-token="f8272d05-9d44-4569-98a1-6a5456b9c30a" async></script>
 </body>
 </html>

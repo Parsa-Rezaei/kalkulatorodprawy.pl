@@ -10,9 +10,7 @@ NAME = 'KalkulatorOdprawy.pl'
 UPDATED = '2026-12-14'
 UPDATED_PL = '14 grudnia 2026 r.'
 
-CSP = ("default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; "
-       "connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; "
-       "frame-src 'none'; worker-src 'none'; upgrade-insecure-requests")
+CSP = "default-src 'none'; script-src 'self' https://aiweblifting.com; style-src 'self'; img-src 'self' data: https://aiweblifting.com; font-src 'self'; connect-src 'self' https://aiweblifting.com wss://aiweblifting.com; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src https://aiweblifting.com; worker-src 'none'; upgrade-insecure-requests; media-src https://aiweblifting.com https://storage.googleapis.com"
 
 # Oficjalne źródła (ELI – Dziennik Ustaw)
 SRC = {
@@ -94,6 +92,7 @@ def footer():
   </div>
   <p class="mx-auto max-w-6xl px-4 sm:px-6 pb-10 text-xs text-slate-600">© 2026 {NAME} · Serwis informacyjny – to nie jest porada prawna ani podatkowa · Ostatnia aktualizacja: {UPDATED_PL}</p>
 </footer>
+<script src="https://aiweblifting.com/widget.js" data-client="kalkulatorodprawy-pl" data-token="f8272d05-9d44-4569-98a1-6a5456b9c30a" async></script>
 </body>
 </html>
 '''
@@ -289,10 +288,11 @@ priv = head('Polityka prywatności i cookies – KalkulatorOdprawy.pl', PRIV_DES
   <p class="mt-3 text-sm text-slate-600">Ostatnia aktualizacja: <time datetime="{UPDATED}">{UPDATED_PL}</time></p>
   <h2 class="h2 mt-10">Administrator</h2>
   <p>Administratorem danych jest Mohammad Parsa Rezaei, ul. Politechniki 3B, pok. 717, 93-590 Łódź, e-mail: <a class="link font-normal" href="mailto:parsa.rezaei.2014@gmail.com">parsa.rezaei.2014@gmail.com</a>.</p>
+<p><strong>Czat i asystent głosowy AI.</strong> Na stronie działa czat tekstowy i głosowy AiWebLifting (aiweblifting.com). Odpowiada sztuczna inteligencja, nie człowiek, i może się mylić. Skrypt czatu ładuje się z serwera aiweblifting.com, który otrzymuje techniczne dane połączenia (np. adres IP). Czat może otrzymać adres i tytuł strony, tekst widoczny na stronie (do ok. 5000 znaków) oraz to, co napiszesz lub powiesz w czacie. Formularze i kalkulatory same nie wysyłają wpisanych danych, ale dane wyświetlone na ekranie (np. w wyniku lub podglądzie dokumentu) mogą trafić do czatu – to wyjątek od zapewnień, że dane zostają tylko w przeglądarce. Mikrofon działa tylko po Twojej zgodzie w przeglądarce. Czat zapisuje ustawienia i ostatnie wiadomości w pamięci przeglądarki (localStorage), od 30 minut do ok. 14 dni. Nie podawaj w czacie numeru PESEL, danych o zdrowiu, numerów kont ani haseł. Podstawa: art. 6 ust. 1 lit. f RODO (odpowiadanie na pytania użytkowników).</p>
   <h2 class="h2 mt-10">Dane w kalkulatorze</h2>
   <p>Dane wpisywane do kalkulatora i generatora wezwania (wynagrodzenie, dane pracodawcy, numer rachunku) są przetwarzane w Twojej przeglądarce i nie są wysyłane do administratora. Jedyne dane wysyłane na serwer serwisu przy płatności to losowy identyfikator zamówienia i identyfikator płatności Stripe (weryfikacja, czy zapłacono). Plik PDF powstaje na Twoim urządzeniu.</p>
   <h2 class="h2 mt-10">Pliki cookie i pamięć przeglądarki</h2>
-  <p>Serwis <strong>nie ustawia plików cookie</strong> i nie używa analityki ani zewnętrznych skryptów. Po przekierowaniu na stronę płatności Stripe (stripe.com) obowiązują zasady i pliki cookie Stripe – to odrębna strona innego administratora. Korzysta z pamięci przeglądarki: localStorage – tylko gdy zaznaczysz „Zapamiętaj wpisane dane” (bez numeru rachunku) oraz losowy identyfikator zamówienia po płatności; sessionStorage – na czas płatności pełny formularz, usuwany po zamknięciu karty. Dane te usuniesz przyciskiem „Wyczyść dane” lub w ustawieniach przeglądarki.</p>
+  <p>Serwis <strong>nie ustawia plików cookie</strong> i nie używa analityki ani zewnętrznych skryptów (poza czatem AI). Po przekierowaniu na stronę płatności Stripe (stripe.com) obowiązują zasady i pliki cookie Stripe – to odrębna strona innego administratora. Korzysta z pamięci przeglądarki: localStorage – tylko gdy zaznaczysz „Zapamiętaj wpisane dane” (bez numeru rachunku) oraz losowy identyfikator zamówienia po płatności; sessionStorage – na czas płatności pełny formularz, usuwany po zamknięciu karty. Dane te usuniesz przyciskiem „Wyczyść dane” lub w ustawieniach przeglądarki.</p>
   <h2 class="h2 mt-10">Płatności</h2>
   <p>Płatność BLIK za plik PDF obsługuje Stripe jako odrębny administrator danych płatniczych. Administrator otrzymuje od Stripe dane transakcji (np. adres e-mail, kwotę, identyfikator płatności) w celu wykonania umowy (art. 6 ust. 1 lit. b RODO) oraz obowiązków podatkowych (art. 6 ust. 1 lit. c RODO). Do serwera serwisu trafia tylko losowy identyfikator zamówienia i identyfikator płatności.</p>
   <h2 class="h2 mt-10">Hosting</h2>
